@@ -1,0 +1,6 @@
+{
+  "name": "FreelancerPay",
+  "description": "The ultimate global digital wallet, payment engine, and invoicing system for freelancers and independent agencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
